@@ -1,6 +1,6 @@
 const supabase = require('../supabase');
-const { sendText, sendList } = require('./evolution');
-const sessions = require('./sessions');
+const { sendText, sendList } = require('../evolution');
+const sessions = require('../sessions');
 
 const INSTANCE = process.env.INSTANCE_CLIENTE;
 
