@@ -1,4 +1,4 @@
-const supabase = require('./supabase');
+const supabase = require('../supabase');
 const { sendText, sendList } = require('./evolution');
 const sessions = require('./sessions');
 
